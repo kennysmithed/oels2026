@@ -165,7 +165,7 @@ We will provide some extra drop-in labs after the conclusion of the regular lect
 - Thursday 26th November, 10am-11am (the usual office hour)
 - Monday 30th November, 10am-11am
 - Wednesday 2nd December, 9am-11am, **MBA Suite, Business School**
-- Thursday 3rd December, 10am-11am (the usual office hour)
+- Thursday 3rd December, 4pm-5pm (change to usual office hour)
 - Monday 7th December, 10am-11am
 - Monday 7th December, 2pm-4pm
 
